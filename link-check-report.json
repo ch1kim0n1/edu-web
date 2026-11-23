@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-16T15:22:56Z",
+  "generatedAt": "2026-11-23T17:49:42Z",
   "summary": {
     "total": 84,
-    "working": 64,
-    "restricted": 17,
+    "working": 65,
+    "restricted": 16,
     "broken": 0,
     "timeout": 3
   },
@@ -45,15 +45,6 @@
       "finalUrl": "https://nordvpn.com/student-discount/",
       "companies": [
         "NordVPN"
-      ]
-    },
-    {
-      "url": "https://support.apple.com/en-us/HT205928",
-      "classification": "restricted",
-      "status": 429,
-      "finalUrl": "https://support.apple.com/en-us/106008",
-      "companies": [
-        "Apple Music"
       ]
     },
     {
@@ -298,6 +289,15 @@
       "finalUrl": "https://store.ubisoft.com/us/home?lang=en_US",
       "companies": [
         "Ubisoft Store"
+      ]
+    },
+    {
+      "url": "https://support.apple.com/en-us/HT205928",
+      "classification": "working",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/106008",
+      "companies": [
+        "Apple Music"
       ]
     },
     {
