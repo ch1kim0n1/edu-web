@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T18:52:44Z",
+  "generatedAt": "2026-12-07T18:56:47Z",
   "summary": {
     "total": 84,
-    "working": 65,
-    "restricted": 16,
+    "working": 64,
+    "restricted": 17,
     "broken": 0,
     "timeout": 3
   },
@@ -45,6 +45,15 @@
       "finalUrl": "https://nordvpn.com/student-discount/",
       "companies": [
         "NordVPN"
+      ]
+    },
+    {
+      "url": "https://support.apple.com/en-us/HT205928",
+      "classification": "restricted",
+      "status": 429,
+      "finalUrl": "https://support.apple.com/en-us/HT205928",
+      "companies": [
+        "Apple Music"
       ]
     },
     {
@@ -292,15 +301,6 @@
       ]
     },
     {
-      "url": "https://support.apple.com/en-us/HT205928",
-      "classification": "working",
-      "status": 200,
-      "finalUrl": "https://support.apple.com/en-us/106008",
-      "companies": [
-        "Apple Music"
-      ]
-    },
-    {
       "url": "https://surfshark.com/student-discount",
       "classification": "working",
       "status": 200,
@@ -340,7 +340,7 @@
       "url": "https://www.adobe.com/creativecloud/buy/students.html",
       "classification": "working",
       "status": 200,
-      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html?promoid=KHXYP&sdid=KIGPW",
+      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html",
       "companies": [
         "Adobe"
       ]
