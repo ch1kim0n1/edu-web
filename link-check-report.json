@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T18:56:47Z",
+  "generatedAt": "2026-12-15T01:10:12Z",
   "summary": {
     "total": 84,
-    "working": 64,
-    "restricted": 17,
+    "working": 63,
+    "restricted": 18,
     "broken": 0,
     "timeout": 3
   },
@@ -150,7 +150,7 @@
       "url": "https://www.mathworks.com/academia/tah-support-program/students.html",
       "classification": "restricted",
       "status": 403,
-      "finalUrl": "https://www.mathworks.com/academia/campus/resources.html",
+      "finalUrl": "https://www.mathworks.com/academia/campus/resources.html?s_tid=ac_stu_tah_bod",
       "companies": [
         "MATLAB"
       ]
@@ -180,6 +180,15 @@
       "finalUrl": "https://www.urbanoutfitters.com/",
       "companies": [
         "Urban Outfitters"
+      ]
+    },
+    {
+      "url": "https://www.usselfstorage.com/",
+      "classification": "restricted",
+      "status": 403,
+      "finalUrl": "https://www.usselfstorage.com/",
+      "companies": [
+        "U.S. Self Storage"
       ]
     },
     {
@@ -340,7 +349,7 @@
       "url": "https://www.adobe.com/creativecloud/buy/students.html",
       "classification": "working",
       "status": 200,
-      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html",
+      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html?mv=search&mv2=paidsearch&sa=X&sdid=6NCS7248",
       "companies": [
         "Adobe"
       ]
@@ -732,15 +741,6 @@
       "finalUrl": "https://www.usbank.com/bank-accounts/checking-accounts/student-checking-account.html",
       "companies": [
         "U.S. Bank"
-      ]
-    },
-    {
-      "url": "https://www.usselfstorage.com/",
-      "classification": "working",
-      "status": 200,
-      "finalUrl": "https://usselfstorage.com/",
-      "companies": [
-        "U.S. Self Storage"
       ]
     },
     {
