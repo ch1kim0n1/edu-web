@@ -1,13 +1,22 @@
 {
-  "generatedAt": "2026-12-15T01:10:12Z",
+  "generatedAt": "2026-12-21T14:46:13Z",
   "summary": {
     "total": 84,
     "working": 63,
-    "restricted": 18,
-    "broken": 0,
+    "restricted": 17,
+    "broken": 1,
     "timeout": 3
   },
   "results": [
+    {
+      "url": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
+      "classification": "broken",
+      "status": 404,
+      "finalUrl": "https://www.bankofamerica.com/banking-information/error-page-en.html",
+      "companies": [
+        "Bank of America"
+      ]
+    },
     {
       "url": "https://subscribe.washingtonpost.com/student",
       "classification": "timeout",
@@ -48,15 +57,6 @@
       ]
     },
     {
-      "url": "https://support.apple.com/en-us/HT205928",
-      "classification": "restricted",
-      "status": 429,
-      "finalUrl": "https://support.apple.com/en-us/HT205928",
-      "companies": [
-        "Apple Music"
-      ]
-    },
-    {
       "url": "https://tidal.com/plans/student",
       "classification": "restricted",
       "status": 403,
@@ -86,20 +86,22 @@
     {
       "url": "https://www.amazon.com/amazonprime/student",
       "classification": "restricted",
-      "status": 429,
+      "status": null,
       "finalUrl": "https://www.amazon.com/amazonprime/student",
       "companies": [
         "Amazon"
-      ]
+      ],
+      "error": "HTTPSConnectionPool(host='www.amazon.com', port=443): Max retries exceeded with url: /amazonprime/student (Caused by Res"
     },
     {
       "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G8PRQ47B8YJ9Q8QK",
       "classification": "restricted",
-      "status": 403,
+      "status": null,
       "finalUrl": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G8PRQ47B8YJ9Q8QK",
       "companies": [
         "Amazon Music"
-      ]
+      ],
+      "error": "HTTPSConnectionPool(host='www.amazon.com', port=443): Max retries exceeded with url: /gp/help/customer/display.html?node"
     },
     {
       "url": "https://www.amtrak.com/student-discounts",
@@ -150,7 +152,7 @@
       "url": "https://www.mathworks.com/academia/tah-support-program/students.html",
       "classification": "restricted",
       "status": 403,
-      "finalUrl": "https://www.mathworks.com/academia/campus/resources.html?s_tid=ac_stu_tah_bod",
+      "finalUrl": "https://www.mathworks.com/academia/campus/resources.html",
       "companies": [
         "MATLAB"
       ]
@@ -310,6 +312,15 @@
       ]
     },
     {
+      "url": "https://support.apple.com/en-us/HT205928",
+      "classification": "working",
+      "status": 200,
+      "finalUrl": "https://support.apple.com/en-us/106008",
+      "companies": [
+        "Apple Music"
+      ]
+    },
+    {
       "url": "https://surfshark.com/student-discount",
       "classification": "working",
       "status": 200,
@@ -349,7 +360,7 @@
       "url": "https://www.adobe.com/creativecloud/buy/students.html",
       "classification": "working",
       "status": 200,
-      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html?mv=search&mv2=paidsearch&sa=X&sdid=6NCS7248",
+      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html",
       "companies": [
         "Adobe"
       ]
@@ -379,15 +390,6 @@
       "finalUrl": "https://www.backmarket.com/en-us/student-discount",
       "companies": [
         "Back Market"
-      ]
-    },
-    {
-      "url": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
-      "classification": "working",
-      "status": 200,
-      "finalUrl": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
-      "companies": [
-        "Bank of America"
       ]
     },
     {

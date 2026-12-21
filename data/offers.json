@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-21",
     "version": "1.2.0",
     "source": "Open Source Curation"
   },
@@ -754,21 +754,6 @@
       "shortDescription": "College-focused checking account options may include waived fees and sign-up incentives.",
       "eligibilityNotes": "Offer and bonus amounts vary by location, date, and account requirements.",
       "officialUrl": "https://account.chase.com/consumer/banking/student-checking",
-      "addedDate": "2026-02-28"
-    },
-    {
-      "id": "bank-of-america-student-banking",
-      "companyName": "Bank of America",
-      "logoIcon": "simple-icons:bankofamerica",
-      "area": "other",
-      "offerType": "offer",
-      "pricingModel": "free",
-      "discountValue": null,
-      "discountUnit": "none",
-      "valueText": "Student banking products with reduced fees",
-      "shortDescription": "Student-focused banking accounts and education-related banking guidance.",
-      "eligibilityNotes": "Fee waivers and incentives depend on account type and customer profile.",
-      "officialUrl": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
       "addedDate": "2026-02-28"
     },
     {
