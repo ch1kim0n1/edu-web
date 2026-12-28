@@ -1,22 +1,13 @@
 {
-  "generatedAt": "2026-12-21T14:46:13Z",
+  "generatedAt": "2026-12-28T16:02:39Z",
   "summary": {
-    "total": 84,
+    "total": 83,
     "working": 63,
     "restricted": 17,
-    "broken": 1,
+    "broken": 0,
     "timeout": 3
   },
   "results": [
-    {
-      "url": "https://www.bankofamerica.com/deposits/checking/advantage-banking/",
-      "classification": "broken",
-      "status": 404,
-      "finalUrl": "https://www.bankofamerica.com/banking-information/error-page-en.html",
-      "companies": [
-        "Bank of America"
-      ]
-    },
     {
       "url": "https://subscribe.washingtonpost.com/student",
       "classification": "timeout",
@@ -360,7 +351,7 @@
       "url": "https://www.adobe.com/creativecloud/buy/students.html",
       "classification": "working",
       "status": 200,
-      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html",
+      "finalUrl": "https://www.adobe.com/education/students/creativecloud.html?ef_id=Cj0KCQiAmNeqBhD4ARIsADsYfTfugdnudbGgN-rkuKqW95n5Pkf0ZHmO8c1YEVcaFq3N0c_uJV1DT3waAtwjEALw_wcB:G:s&mv=search&mv=search&s_kwcid=AL!3085!3!665017448141!p!!g!!premiere%20pro%20academic&sdid=1NZGDDHQ",
       "companies": [
         "Adobe"
       ]
